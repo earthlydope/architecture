@@ -4,3 +4,6 @@
 [submodule "aws-architecture"]
 	path = aws-architecture
 	url = https://github.com/earthlydope/aws-architecture-skill.git
+[submodule "databricks-architecture"]
+	path = databricks-architecture
+	url = https://github.com/earthlydope/databricks-architecture-skill.git
