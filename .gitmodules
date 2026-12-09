@@ -1,0 +1,6 @@
+[submodule "azure-architecture"]
+	path = azure-architecture
+	url = https://github.com/earthlydope/azure-architecture-skill.git
+[submodule "aws-architecture"]
+	path = aws-architecture
+	url = https://github.com/earthlydope/aws-architecture-skill.git
